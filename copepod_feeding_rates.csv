@@ -17,27 +17,16 @@
 "Labidocera trispinosa","Copepod","",466.572129148298,NA,"Copepod nauplii",219.780797878717,NA,"18",NA,"684.850075584999",394.341937265028,0.00571024347819299,0.00328800208355404,"Linear","Landry (1978)",NA
 "Labidocera trispinosa","Copepod","",466.572129148298,NA,"Copepod nauplii",237.076254961897,NA,"18",NA,"8918.44087194397",3144.93618558234,0.0933346693417185,0.0329128805356033,"Linear","Landry (1978)",NA
 "Labidocera trispinosa","Copepod","",466.572129148298,NA,"Copepod nauplii",303.432904492848,NA,"18",NA,"2282.89539206782",1313.63328966929,0.0500914859998058,0.0288238540263316,"Linear","Landry (1978)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",123.060619393852,NA,"8",NA,"31.7568254846329",NA,3.71855526894031e-05,1.11556658068209e-05,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",165.79251532265,NA,"8",NA,"23.3865782265191",NA,6.69639884999037e-05,2.00891965499711e-05,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",233.345494247462,NA,"8",NA,"17.8740276445539",NA,0.000142692304428338,4.28076913285014e-05,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",296.249113904459,NA,"8",NA,"6.08528310996159",NA,9.94104034738373e-05,2.98231210421512e-05,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",443.393298171389,NA,"8",NA,"0.381821685330924",NA,2.09125904416617e-05,6.27377713249852e-06,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",524.515206079498,NA,"8",NA,"0.381821685330924",NA,3.46190151090322e-05,1.03857045327097e-05,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",611.095092386457,NA,"8",NA,"0.381821685330924",NA,5.47478219961659e-05,1.64243465988498e-05,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",711.10558672835,NA,"8",NA,"0.572732527996385",NA,0.000129399914565267,3.88199743695801e-05,"Linear","Greene and Landry (1988)",NA
-"Neocalanus cristatus","Copepod","CV",2077.45021465706,NA,"Calanus pacificus nauplii",872.437543925357,NA,"8",NA,"0.190910842665462",NA,7.96550844378715e-05,2.38965253313614e-05,"Linear","Greene and Landry (1988)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",126.219717533806,NA,"8",NA,"536.629923999477",NA,0.000678010417331333,0.0002034031251994,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",171.649159344313,NA,"8",NA,"827.72634503693",NA,0.00263021765742343,0.000789065297227028,"Linear","Greene and Landry (1985)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus NI-II",123.669702249919,NA,"8",NA,"45.7390560552671",12.9262549721407,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus NIII-IV",168.163839724917,NA,"8",NA,"38.7787649164221",23.8638553331828,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus NV-VI",236.489986025581,NA,"8",NA,"29.8298191664785",17.8978914998871,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus CI",297.682821094039,NA,"8",NA,"9.94327305549285",14.9149095832393,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus CII",447.867265312133,NA,"8",NA,"1.98865461109857",3.97730922219714,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus CIII",528.918576574124,NA,"8",NA,"0",0,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus CIV",609.027372345479,NA,"8",NA,"0",0,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus CV",716.59850772238,NA,"8",NA,"0",0,NA,NA,NA,"Greene and Landry (1988)",NA
+"Neocalanus cristatus","Copepod","CV",2393.48135469997,NA,"Calanus pacificus CVI",873.656188476635,NA,"8",NA,"0",0,NA,NA,NA,"Greene and Landry (1988)",NA
 "Euchaeta elongata","Copepod","F",2201.14452506639,NA,"Calanus pacificus nauplii",220.114452506639,NA,"8",NA,"118.279494397826",NA,0.00347935010757806,3.13994696842072e-05,"Extracted","Yen (1983)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",233.345494247462,NA,"8",NA,"1155.1043489863",NA,0.00922145275199186,0.00276643582559756,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",303.854146524223,NA,"8",NA,"2228.36419698525",NA,0.0392791012690043,0.0117837303807013,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",436.48351900145,NA,"8",NA,"1755.39962989252",NA,0.0917190231900078,0.0275157069570023,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",526.718044111387,NA,"8",NA,"1673.55512890517",NA,0.153657754050195,0.0460973262150585,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",557.37768026318,NA,"8",NA,"2546.76768676825",NA,0.277088129253839,0.0831264387761518,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",585.449648298902,NA,"8",NA,"1955.52362527768",NA,0.246553733793077,0.0739661201379232,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",615.333882913284,NA,"8",NA,"627.602349651762",NA,0.0918749083330963,0.0275624724999289,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",713.147051208993,NA,"8",NA,"154.637782559026",NA,0.0352397447597206,0.0105719234279162,"Linear","Greene and Landry (1985)",NA
-"Euchaeta elongata","Copepod","",2154.29736867961,NA,"Calanus pacificus nauplii-copepodite / Pseudocalanus spp female",870.496780377864,NA,"8",NA,"154.637782559026",NA,0.0640909913652883,0.0192272974095865,"Linear","Greene and Landry (1985)",NA
 "Euchaeta elongata","Copepod","F",2201.14452506639,NA,"Aetideus divergens",702.954951725278,NA,"8",NA,"0",NA,0.00970781634953877,7.52701740961019e-06,"Extracted","Yen (1983)",NA
 "Corycaeus anglicus","Copepod","",319.9476,NA,"Acartia clausii / Pseudocalanus sp / Acartia longiremis / Calanus pacificus nauplii",70.22888,NA,"15",NA,"4.04951",NA,5.28787063385268e-06,NA,"Linear","Landry et al (1985)",NA
 "Corycaeus anglicus","Copepod","",319.9476,NA,"Acartia clausii / Pseudocalanus sp / Acartia longiremis / Calanus pacificus nauplii",83.98175,NA,"15",NA,"0",NA,0,NA,"Linear","Landry et al (1985)",NA
@@ -503,6 +492,16 @@
 "Diacyclops thomasi","Copepod","A",520,115,"Polyarthra vulgaris",210,50,"16",NA,"38.8041249382113",19.4020624691057,0.0124173199802276,0.00694149289353883,"Linear","Stemberger (1985)","Vanderploeg et al (1992); Stemberger & Gilbert (1985); Bottrell et al (1976)"
 "Diacyclops thomasi","Copepod","A",520,115,"Synchaeta pectinata",180,45,"16",NA,"377.829637556268",12.2539341910141,0.167924283358341,0.0423328634366491,"Linear","Stemberger (1985)","Vanderploeg et al (1992); Stemberger & Gilbert (1985); Bottrell et al (1976)"
 "Diacyclops thomasi","Copepod","A",520,115,"Synchaeta pectinata",180,45,"16",NA,"245.078683820282",5.10580591292254,0.130708631370817,0.0327904238940873,"Linear","Stemberger (1985)","Vanderploeg et al (1992); Stemberger & Gilbert (1985); Bottrell et al (1976)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus NI-II",144.215764286944,NA,"8",NA,"106",NA,0.00020034,6.0102e-05,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus NIII-IV",185.927576692955,NA,"8",NA,"138",NA,0.0005589,0.00016767,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus NV-VI",240.58830338862,NA,"8",NA,"204",NA,0.0017901,0.00053703,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus CI",339.92559697448,NA,"8",NA,"409",NA,0.01012275,0.003036825,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus CII",399.079703891855,NA,"8",NA,"313",NA,0.01253565,0.003760695,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus CIII",561.582457107252,NA,"8",NA,"287",NA,0.0320292,0.00960876,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus CIV",757.235266763314,NA,"8",NA,"111",NA,0.0303696,0.00911088,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus CV",1015.87044226217,NA,"8",NA,"27",NA,0.0178362,0.00535086,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Calanus pacificus CVI",1126.17609461382,NA,"8",NA,"27",NA,0.0243,0.00729,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
+"Euchaeta elongata","Copepod","F",2154.29736867961,NA,"Pseudocalanus sp.",446.923279322855,NA,"8",NA,"348",NA,0.019575,0.0058725,"Linear","Greene and Landry (1985)","Kiorboe (2016)"
 "Euchaeta elongata","Copepod","F",2201.14452506639,NA,"Calanus pacificus female",833.739020082301,181.893392514748,"8",NA,"12.7842082142051",NA,0.006455513779845,2.59017952036586e-06,"Extracted","Yen (1983)",NA
 "Euchaeta elongata","Copepod","F",2201.14452506639,NA,"Pseudocalanus spp",400.692088228189,38.295252798599,"8",NA,"447.447287497178",NA,0.0153165041772748,1.93341035423321e-05,"Extracted","Yen (1983)",NA
 "Tortanus spp","Copepod","CI-III",259.4118,NA,"Balanus spp. nauplii",149.137056296404,NA,"20",0,NA,NA,NA,NA,NA,"Uye and Kayano (1994b)",""
@@ -541,30 +540,30 @@
 "Tortanus spp","Copepod","CVI F",446.7908,NA,"Pseudodiaptomus marinus CIII-CIV",208.392032680941,NA,"20",1,NA,NA,NA,NA,NA,"Uye and Kayano (1994b)",""
 "Tortanus spp","Copepod","CVI F",446.7908,NA,"Pseudodiaptomus marinus CVI",330.775724102457,NA,"20",0,NA,NA,NA,NA,NA,"Uye and Kayano (1994b)",""
 "Tortanus spp","Copepod","CVI F",446.7908,NA,"Calanopia thompsoni",481.279119256867,NA,"20",0,NA,NA,NA,NA,NA,"Uye and Kayano (1994b)",""
-"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Chlamydomonas sp",11,NA,"15",NA,"98",NA,0.0184911582765182,0.004455081115974,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"353",NA,0.0136129119551807,0.00699167477856986,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Lauderia borealis",28.7,NA,"15",NA,"816",NA,0.038120075299675,0.00511384423416967,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"240",NA,0.0352258856831395,0.00466594052623823,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIII",196.624352579007,NA,"Gonyaulax polyedra",34.8,NA,"15",NA,"164",NA,0.0414258323109934,0.0080836077076532,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIII",196.624352579007,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"168",NA,0.0709227716079961,0.00869449908999059,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIII",196.624352579007,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"164",NA,0.0544009001915693,0.0123748179669716,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Chlamydomonas sp",11,NA,"15",NA,"162",NA,0.0334685961268371,0.00471762870776738,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"530",NA,0.0548667819716933,0.00337037419605725,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"463",NA,0.0548667819716933,0.00337037419605725,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"356",NA,0.0548667819716933,0.00337037419605725,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"287",NA,0.0548667819716933,0.00337037419605725,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Chlamydomonas sp",11,NA,"15",NA,"78",NA,0.0183880549986728,0.00756678305080875,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Gonyaulax polyedra",34.8,NA,"15",NA,"446",NA,0.0573151060674414,0.00343094127432128,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"557",NA,0.0631613751927935,0.00895311067392158,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Isochrysis galbana",4.3,NA,"15",NA,"39",NA,0.00544863679223721,0.00215446835239203,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Lauderia borealis",28.7,NA,"15",NA,"861",NA,0.0695592293267579,0.00917359818737497,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Peridinium trochoideum",17.6,NA,"15",NA,"162",NA,0.041367101924199,0.00717670558681427,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"484",NA,0.0567989649639647,0.00620348150240692,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Chlamydomonas sp",11,NA,"15",NA,"68",NA,0.0263780706281459,0.0029435388821355,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"569",NA,0.0527660318870125,0.00597588161833497,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Isochrysis galbana",4.3,NA,"15",NA,"8",NA,0.00345284988810723,0.00134899115534656,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Lauderia borealis",28.7,NA,"15",NA,"642",NA,0.0651176267574252,0.0059096524851852,"Extracted","Fernandez (1979)","Kiorboe (2016)"
-"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"316",NA,0.0471316570024936,0.0037087124557381,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Chlamydomonas sp",11,NA,"15",NA,"98",NA,0.0184911582765537,0.00445508111599926,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"353",NA,0.0136134993063481,0.00699175731348107,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Lauderia borealis",28.7,NA,"15",NA,"816",NA,0.0381200337148455,0.00511383138443335,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","CI",288.049499612127,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"240",NA,0.0352258856837398,0.00466594052646073,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIII",196.624352579007,NA,"Gonyaulax polyedra",34.8,NA,"15",NA,"164",NA,0.041425832312379,0.00808360770850967,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIII",196.624352579007,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"168",NA,0.0709227944461441,0.0086945476489636,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIII",196.624352579007,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"164",NA,0.0544009001924632,0.0123748179673623,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Chlamydomonas sp",11,NA,"15",NA,"162",NA,0.0334685960564544,0.00471762869196267,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"530",NA,0.0426480512931222,0.00362070240222112,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"463",NA,0.0426480512931222,0.00362070240222112,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"356",NA,0.0426480512931222,0.00362070240222112,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NIV",214.62887543537,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"287",NA,0.0426480512931222,0.00362070240222112,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Chlamydomonas sp",11,NA,"15",NA,"78",NA,0.0254825857727148,0.00709031775701892,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Gonyaulax polyedra",34.8,NA,"15",NA,"446",NA,0.0573066321355722,0.00343075075797807,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"557",NA,0.0631613751924323,0.00895311067365329,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Isochrysis galbana",4.3,NA,"15",NA,"39",NA,0.00536875957314335,0.00229195745553242,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Lauderia borealis",28.7,NA,"15",NA,"861",NA,0.0695592132227041,0.00917359554135596,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Peridinium trochoideum",17.6,NA,"15",NA,"162",NA,0.0413671035954294,0.00717662527805782,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NV",235.500633418102,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"484",NA,0.0567989659660974,0.00620348186458538,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Chlamydomonas sp",11,NA,"15",NA,"68",NA,0.0262025267192629,0.00293907615188876,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Gymnodinium splendens",29.6,NA,"15",NA,"569",NA,0.0527586290481259,0.00597152956282488,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Isochrysis galbana",4.3,NA,"15",NA,"8",NA,0.00344914324572021,0.00134643453535985,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Lauderia borealis",28.7,NA,"15",NA,"642",NA,0.0651177466719761,0.00590967642045529,"Extracted","Fernandez (1979)","Kiorboe (2016)"
+"Calanus pacificus","Copepod","NVI",264.575171625369,NA,"Thallasiosira fluviatilis",12.3,NA,"15",NA,"316",NA,0.0471316569859587,0.00370871244963997,"Extracted","Fernandez (1979)","Kiorboe (2016)"
 "Rhincalanus nasutus","Copepod","CV + A",1051.70383941268,NA,"Bacteria",0.8,NA,"22",NA,"0",NA,0,NA,"Linear","Sommer et al (2002b)",""
 "Rhincalanus nasutus","Copepod","CV + A",1051.70383941268,NA,"Chlorella spp",2.7,NA,"22",NA,"1.5206765582692",NA,4.96878528303096e-05,NA,"Linear","Sommer et al (2002b)",""
 "Rhincalanus nasutus","Copepod","CV + A",1051.70383941268,NA,"Small pennate diatoms",8.257,NA,"22",NA,"2.76486646958036",NA,0.0361050183236279,NA,"Linear","Sommer et al (2002b)",""

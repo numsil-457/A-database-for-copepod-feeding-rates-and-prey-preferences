@@ -201,36 +201,3 @@ add_feeding_trait = function(data_species, fm.dataset){
   
   return(strait)
 }
-
-## Get the foraging behavior of Acartia and Centropages species
-# switcher.behavior = read.csv('switcher_behavior.csv')
-# 
-# add_foraging_switchers = function(dat, sw.dt = switcher.behavior){
-#   
-#   dat.stage = dat$stage
-#   
-#   # Homogenize the stage variable to compare
-#   adult_groups = c("F", "M", "NA", "CVI", "A")
-#   ind.adults = unique( c(grep( paste(adult_groups, collapse='|'), dat$stage ),
-#                          which(dat$stage=='' | is.na(dat$stage))) )
-#   dat.stage[ind.adults] = "A"
-#   
-#   # Check the namings of columns, as it can change between datasets
-#   ref.name  = c('ref', 'primary.reference')[which(c('ref', 'primary.reference') %in% names(dat))]
-#   prey.name = c('prey', 'prey.species')[which(c('prey', 'prey.species') %in% names(dat))]
-#   
-#   # Find the foraging behavior of switchers
-#   for(il in 1:nrow(sw.dt)){
-#     swi = sw.dt[il,]
-#     
-#     ind = intersect( which(dat$species == swi$species & dat.stage == swi$stage ),
-#                      grep(swi$primary.ref, dat[[ref.name]], fixed=T) )
-#     
-#     if(length(ind)>0){
-#       f.behav = c('P', 'A')[which( c('passive', 'active') == swi$behavior )]
-#       if( !is.na(swi$behavior) ){ # Don't override if nothing is found
-#         dat$ac[ind] = f.behav }
-#     }
-#   }
-#   return(dat)
-# }

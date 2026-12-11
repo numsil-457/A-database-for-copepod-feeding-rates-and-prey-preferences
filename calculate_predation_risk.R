@@ -3,13 +3,19 @@ setwd(dirname(rstudioapi::getActiveDocumentContext()$path)) # Change path to R s
 
 library(plyr)
 library(dplyr)
+library(shape)
 
 source("get_data/get_other_compilations.R")    # Download datasets from Brun et al. (2016) and Pata and Hunt (2023)
 source("get_data/get_feeding_behavior_data.R") 
 source("get_data/get_zoo_time_series.R") # Extract copepod time series with size > cop.ts
 
 modb = read.csv(file = "copepod_ops_database.csv", header = T) # Copepod OPS dataset
-lesd.seq = seq(3.5, 7, length.out=100) # Function of predation risk per size
+lesd.seq = seq(log(100), log(1500), length.out=2000) # Function of predation risk per size
+lesd.shift = c('ac_1'=5.5, 'ac_2'=6.1) # Size groups from main.R
+
+col.filter   = rgb(0.2, 0.3, 0.9, alpha = 0.9)
+col.ambush   = rgb(0.9, 0.1, 0.2, alpha = 0.9)
+col.switcher = 'darkorange'
 
 # Calculate the Imax following the method of Wirtz, 2013 (http://academic.oup.com/plankt/article/35/1/33/1517918/How-fast-can-plankton-feed-Maximum-ingestion-rate)
 imax = function(lesd, lops, a0=0.2, v=1.2, n){
@@ -26,28 +32,11 @@ imax = function(lesd, lops, a0=0.2, v=1.2, n){
 }
 
 # Calculate the OPS following the method of Garcia-Oliva and Wirtz, 2025 (https://www.nature.com/articles/s41559-025-02647-1)
-OPS.model = function(lesd, s, m){
-  PFG.list = log( c(50, 1e2, 1e3, 1e4, 1e5, 1e6) )
-  
-  # PFGi = PFG.list[ which.min( abs(PFG.list - lesd) ) ] # Corresponding size group
-  PFGi = PFG.list[ unlist(sapply(lesd, function(x) which.min(abs(x-PFG.list)))) ]
-  
-  Stiff = 0.05 * exp(0.26 * PFGi) # Stiffness
-  
-  mf = 0.12 - 0.23 * PFGi # Ref. feeding mode
-  
-  smax = 1.9e-2 * PFGi**2 # Max specialization
-  
-  sf = s * smax # Scaled specialization
-  
-  lops.mod = -1.73 + exp(-sf**2) * (lesd - PFGi) + PFGi -0.011 * (lesd - (PFGi -3))**2 + m + mf + sf/sqrt(Stiff)
-  
-  return(lops.mod)
-}
+source('./fit_OPS_gelatinous_GO2025.R')
 
 ## Add the OPS to the gelatinous zooplankton
 gel.ts = gel.ts[ which(!is.na(gel.ts$mean.esd)), ]
-gel.ts$lops = OPS.model( log(gel.ts$mean.esd), -0.22, 2.45 ) # parameter values were derived using the datasets used by Garcia-Oliva and Wirtz, 2025
+gel.ts$lops = OPS.model( log(gel.ts$mean.esd), ops.par[1], ops.par[2] ) # parameter values were derived using the datasets used by Garcia-Oliva and Wirtz, 2025
 gel.ts$imax = imax(log(gel.ts$mean.esd), gel.ts$lops, n=2)
 
 ## Extract the fish time series
@@ -108,9 +97,9 @@ imax.metab = function(params, params.activity.1, params.activity.2, params.scale
   
   return( Imax )
 }
-cop.ts$imax = imax.metab(c(0.24, 1.9/24), 
-                         c(2.5, 3.9, 5.5), c(2.5, 3.9, 6.1), 
-                         c(2.5, 1.1, 5.5), c(2.5, 1.1, 6.4),
+cop.ts$imax = imax.metab(c(0.24, 0.077), 
+                         c(2.3, 3.6, 5.5), c(2.3, 3.6, 6.1), 
+                         c(2.3, 1.02, 5.5), c(2.3, 1.02, 6.1),
                          log(cop.ts$mean.esd), log(cop.ts$ops), 1)
 # Parameter values are taken from Table 1 in the manuscript
 
@@ -164,25 +153,74 @@ plot(lesd.seq, apply( pred.dat[as.character(lesd.seq)], 2, 'mean', na.rm=T),
 
 # Calculate a mean and quantile of the potential predation risk
 pred.mean = exp(apply( log(pred.dat[as.character(lesd.seq)]), 2, 'mean', na.rm=T))
-pred.qt   = apply( pred.dat[as.character(lesd.seq)], 2, 'quantile', probs=c(0.1, 0.9))
+pred.qt   = apply( pred.dat[as.character(lesd.seq)], 2, 'quantile', probs=c(0.05, 0.95))
 
 ## Complete plot - predation risk + prey encounter
 x11(height=6, width=7)
-par(mgp=c(3, 0.3, 0), cex=1.5, mar=c(2.5, 4, 1.5, 0.5), tck=0.02, xpd=F)
+par(fig=c(0,1,0,0.9), mgp=c(3, 0.3, 0), cex=1.5, mar=c(2.5, 4, 0, 0.1), tck=0.02, xpd=F)
 
 plot(lesd.seq, lesd.seq, ylim=log(range(pred.qt)), type='n', ann=F, 
      xaxt='n', yaxt='n', xaxs='i', yaxs='i') # Empty frame
 
-polygon(x=c(lesd.seq, rev(lesd.seq)),
-        y=log( c(pred.qt[1,], rev(pred.qt[2,])) ),
-        col='gray80', border=NA)
-lines(lesd.seq, log(pred.mean), lwd=2)
+# General polygon
+# polygon(x=c(lesd.seq, rev(lesd.seq)),
+#         y=log( c(pred.qt[1,], rev(pred.qt[2,])) ),
+#         col=adjustcolor('gray40', alpha=0.25), border=NA)
+# lines(lesd.seq, log(pred.mean), lwd=2, col='gray40')
 
-mtext(side=2, expression('predation risk, ' *mu*'gC.l'^-1*'.d'^-1),  cex=1.5, line=2.5)
+# Polygon of risk per size class
+polygon.subclass = function(ind, colo){
+  polygon(x=c(lesd.seq[ind], rev(lesd.seq[ind])),
+          y=log( c(pred.qt[1,ind], rev(pred.qt[2,ind])) ),
+          col=adjustcolor(colo, alpha=0.4), border=NA)
+  lines(lesd.seq[ind], log(pred.mean)[ind], lwd=3, col=colo)
+}
+ind.passive  = which(lesd.seq <= lesd.shift[1]) # Search the size groups
+polygon.subclass(ind.passive, adjustcolor(col.ambush, alpha.f=2))
+
+ind.switcher = which(lesd.seq >= lesd.shift[1] & lesd.seq <= lesd.shift[2]) 
+polygon.subclass(ind.switcher, 'darkorange')
+
+ind.active = which(lesd.seq >= lesd.shift[2]) 
+polygon.subclass(ind.active, adjustcolor(col.filter, alpha.f=2))
+
+# mtext(side=2, expression('predation risk, ' *mu*'gC.l'^-1*'.d'^-1),  cex=1.5, line=2.5)
+mtext(side=2, expression('predation risk, ' *mu*'gC.m'^-3*'.d'^-1),  cex=1.5, line=2.5)
 mtext(side=1, expression('copepod body size, ESD ' *mu*'m'), cex=1.5, line=1.5)
 
-axis(1, at=log(c(50, 100, 200, 500, 1e3, 2e3)), labels=c(50, 100, 200, 500, 1e3, 2e3))
-axis(2, at=log( c(10, 1, 0.1, 0.01, 0.001, 1e-6) ), labels=c(10, 1, 0.1, 0.01, 0.001, 1e-6), las=1)
+axis(1, at=log(c(50, 100, 200, 400, 800, 1.6e3)), labels=c(50, 100, 200, 400, 800, 1.6e3))
+axis(2, at=log( c(10, 1, 0.1, 0.01, 0.001, 1e-4, 1e-5, 1e-6) ), 
+     labels=c(10, 1, 0.1, 0.01, 0.001, 1e-4, 1e-5, 1e-6)*1e3, las=1)
+
+# Vertical lines
+abline(v=lesd.shift, lwd=3, lty=2, col='gray40')
+
+# ind.passive = which.min( abs(lesd.seq - lesd.shift[1]) ) # Which lESD is closest to this index
+# ind.active  = which.min( abs(lesd.seq - lesd.shift[2]) )
+# 
+# lines(rep(lesd.shift[1], 2), log(pred.qt[,ind.passive]), col=adjustcolor(col.ambush, alpha.f=2), lwd=4)
+# lines(rep(lesd.shift[2], 2), log(pred.qt[,ind.active]), col=adjustcolor(col.filter, alpha.f=2), lwd=4)
+
+# Arrow for the effect of passive behavior
+segments(log(150), log(5*1e-4), log(150), log(1*1e-6), lwd=4, lty=2,
+         col=adjustcolor(col.ambush, alpha.f=1))
+Arrows(log(150), log(2*1e-6), log(150), log(1*1e-6), code=2, lwd=4,
+       col=adjustcolor(col.ambush, alpha.f=1), arr.type='triangle')
+mtext('passive\nbehavior', side=2, adj=0.25, line=-3.8, cex=1.5)
+
+# Legend - banner
+par(fig=c(0,1,0.9,1), mar=c(0.1, 4, 0, 0.1), new=T)
+
+x.lim = range(lesd.seq)
+plot(0:1, 0:1, type='n', ann=F, ylim=c(0, 1), xlim=x.lim, axes=F, xaxs='i') # xaxs='i' for cancelling shift in text
+
+lines(x = c(min(lesd.seq), lesd.shift[1]*0.995), y = rep(0, 2), lty = 1, lwd=4, col=col.ambush)
+lines(x = lesd.shift, y = rep(0, 2), lty = 1, lwd=4, col='darkorange')
+lines(x = c(lesd.shift[2]*1.005, 10), y = rep(0, 2), lty = 1, lwd=4, col=col.filter)
+
+text(x=(lesd.shift[1]*0.995 + min(lesd.seq))/2, y=0.3, 'Passive', col=col.ambush, adj=0.5)
+text(x=mean(lesd.shift), y=0.3, 'Switcher', col='darkorange', adj=0.5)
+text(x=(lesd.shift[2] + x.lim[2]*1.005)/2, y=0.3, 'Active', col=col.filter, adj=0.5)
 
 #mtext(side=3, '(A)', cex=1.5, adj=0.0, font=2)
 #mtext(side=3, 'predation pressure in the EFWS', cex=1.5, adj=0.06)
